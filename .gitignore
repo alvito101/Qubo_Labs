@@ -1,0 +1,5 @@
+# Local database credentials
+/config/database.local.php
+
+# Local/editor files
+.DS_Store
