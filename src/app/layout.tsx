@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./qubo.css";
 
 export const metadata: Metadata = {
-  title: "Qubo Labs — Smart Attendance Management System",
+  title: "Qubo Labs",
   description:
     "Seat-based QR scanning, peer verification, and real-time attendance analytics.",
 };
