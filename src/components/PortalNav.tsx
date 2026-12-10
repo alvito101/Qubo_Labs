@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { SessionUser } from "@/lib/auth";
+import QuboLogo from "./QuboLogo";
 
 export default function PortalNav({ user }: { user: SessionUser }) {
   const homeHref =
@@ -40,29 +41,10 @@ export default function PortalNav({ user }: { user: SessionUser }) {
           style={{
             display: "flex",
             alignItems: "center",
-            gap: 10,
             textDecoration: "none",
-            color: "#0f172a",
-            fontWeight: 700,
-            fontSize: 18,
           }}
         >
-          <span
-            style={{
-              width: 34,
-              height: 34,
-              borderRadius: 9,
-              background: "linear-gradient(135deg, #3b82f6, #6366f1)",
-              color: "#fff",
-              display: "inline-flex",
-              alignItems: "center",
-              justifyContent: "center",
-              fontSize: 16,
-            }}
-          >
-            Q
-          </span>
-          <span>Qubo Labs</span>
+          <QuboLogo size={34} textColor="#0f172a" />
         </Link>
 
         <div style={{ display: "flex", alignItems: "center", gap: 14 }}>

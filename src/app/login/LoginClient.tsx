@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import QuboLogo from "@/components/QuboLogo";
 
 const ERROR_MESSAGES: Record<string, string> = {
   oauth_not_configured:
@@ -118,29 +119,11 @@ export default function LoginClient({ error }: { error?: string }) {
             style={{
               display: "inline-flex",
               alignItems: "center",
-              gap: 10,
               textDecoration: "none",
-              color: "#0f172a",
               marginBottom: 12,
             }}
           >
-            <span
-              style={{
-                width: 40,
-                height: 40,
-                borderRadius: 10,
-                background: "linear-gradient(135deg, #3b82f6, #6366f1)",
-                color: "#fff",
-                display: "inline-flex",
-                alignItems: "center",
-                justifyContent: "center",
-                fontWeight: 700,
-                fontSize: 18,
-              }}
-            >
-              Q
-            </span>
-            <span style={{ fontSize: 22, fontWeight: 700 }}>Qubo Labs</span>
+            <QuboLogo size={40} textColor="#0f172a" />
           </Link>
           <p style={{ color: "#64748b", fontSize: 14 }}>
             Sign in with your Google account to access Student or Staff portals
